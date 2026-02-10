@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./src/images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Product preview card component</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body class="grid grid-cols-[5%_90%_5%] md:grid-cols-[auto_600px_auto] grid-rows-[7%_86%_7%] md:grid-rows-[auto_450px_auto] md:h-screen text-sm bg-acccream">
+    <main class="col-start-2 col-end-3 row-start-2 row-end-3 flex flex-col md:flex-row h-full">
+      <div class="h-84 md:h-full md:w-sm bg-[url(/src/images/image-product-desktop.jpg)] bg-center bg-cover rounded-t-xl md:rounded-t-none md:rounded-l-xl"></div>
+      <div class="bg-accwhite rounded-b-xl  md:rounded-bl-none md:rounded-r-xl flex flex-col justify-evenly gap-4 md:gap-2 p-4 md:p-6 md:w-sm">
+        <p class="uppercase font-mont font-medium text-xs text-accgray tracking-[0.4em]">Perfume</p>
+        <h1 class="text-3xl text-accblack font-bold font-frau ">Gabrielle Essence Eau De Parfum</h1>
+        <p class="font-mont font-medium text-accgray ">
+          A floral, solar and voluptuous interpretation composed by Olivier
+          Polge, Perfumer-Creator for the House of CHANEL.
+        </p>
+        <div class="flex gap-4 items-center">
+          <p class="text-3xl text-accg1 font-bold font-frau">$149.99</p>
+          <p class="text-accgray text-xs font-medium font-mont line-through">$169.99</p>
+        </div>
+        <button class="flex justify-center items-center gap-3 bg-accg1 rounded-lg p-3 hover:bg-accg2 hover:cursor-pointer hover:shadow-[0px_4px_20px_hsl(158_42%_18%)] transition duration-200">
+          <img src="./src/images/icon-cart.svg" alt="Cart Icon" />
+          <p class="text-accwhite font-mont font-bold">Add to Cart</p>
+        </button>
+      </div>
+    </main>
+  </body>
+</html>
